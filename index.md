@@ -26,11 +26,11 @@ cover: true
 
 <h2 class="h1" style="color: {{site.theme_color}}" id="about">About Me </h2>
 
-I'm Cameron Trapp, a Postdoc in the [Physics & Astronomy Department](https://physics-astronomy.jhu.edu/) at Johns Hopkins University working in the the [FOGGIE collaboration](https://foggie.science/index.html).
+I'm Cameron Trapp, a Postdoc in the [Physics & Astronomy Department](https://physics-astronomy.jhu.edu/) at Johns Hopkins University working in the [FOGGIE collaboration](https://foggie.science/index.html).
  
 I completed my PhD in collaboration with Prof. [Dušan Kereš](https://cass.ucsd.edu/index.php/faculty:Dkeres) at the University of California, San Diego. My doctoral research focused on analyzing gas flows onto and through Milky-Way mass galactic disks utilizing cosmological zoom-in simulations as part of the Feedback in Realistic Environments ([FIRE](https://fire.northwestern.edu/)) collaboration. In addition, I analyzed various sources of Torque on this accreting gas to understand how it radially transports to fuel star forming regions in the inner disk. I am also working on creating a suite of synthetic HI observations in order to train convolutional neural networks to aid in interpretation of observations and facilitate direct observational comparisons. 
 
-In 2024, I started my current position at Johns Hopkins, where I have continued to study cosmological simulations of galaxies, focusing on the evolution of the galactic disks and the tight coupling of the disk morphology to the local environment in which these systems reside. Given the exquisite resolution of the Circumgalactic Medium (the atmosphere around a galaxy) in the FOGGIE simulations, we were able to characterize the observability of the galactic and extragalactic Hydrogen in these systems by creating synthetic radio interferometeric images.
+In 2024, I started my current position at Johns Hopkins, where I have continued to study cosmological simulations of galaxies, focusing on the evolution of the galactic disks and the tight coupling of the disk morphology to the local environment in which these systems reside. Given the exquisite resolution of the Circumgalactic Medium (the atmosphere around a galaxy) in the FOGGIE simulations, we were able to characterize the observability of the galactic and extragalactic Hydrogen in these systems by creating synthetic radio interferometric images.
 
 
 
@@ -43,8 +43,8 @@ In my spare time I enjoy hiking and camping, as well as designing video games in
 <div class="body-social sidebar-social">
   <ul>
     <li> <a href="https://www.linkedin.com/in/cameron-trapp-89a854120/" title="LinkedIn" class="no-mark-external" target="_blank"> <span class="icon-linkedin2"></span> <span aria-hidden="true">LinkedIn </span><span class="sr-only">LinkedIn profile</span></a></li>
-    <li> <a href="https://orcid.org/0000-0001-7813-0268" title="Orcid" class="no-mark-external" target="_blank"> <span class="icon-orcid2"></span> <span aria-hidden="true">Orcid </span><span class="sr-only">LinkedIn profile</span></a></li>
-    <!--<li> <a href="https://twitter.com/ctrapp" title="Twitter" class="no-mark-external" target="_blank"> <span class="icon-twitter"></span> <span aria-hidden="true">Twitter </span><span class="sr-only">Twitter profile</span></a></li>    -->
+    <li> <a href="https://orcid.org/0000-0001-7813-0268" title="Orcid" class="no-mark-external" target="_blank"> <span class="icon-orcid2"></span> <span aria-hidden="true">Orcid </span><span class="sr-only">ORCID profile</span></a></li>
+    <li> <a href="/assets/Trapp_CV.pdf" title="CV" class="no-mark-external" target="_blank"> <span aria-hidden="true">CV </span><span class="sr-only">Curriculum vitae (PDF)</span></a></li>
 
   </ul>
 </div>
@@ -96,7 +96,7 @@ A natural follow up to our previous study on how gas moves onto and through Milk
  physical mechanisms that are driving these flows. To accomplish this, we need to dive into the various sources of torques
  in our simulations to understand where the angular momentum is being transferred to allow this gas to move radially inwards.
  To this effect, we modified the FIRE-2 CR+ code used in our previous study to track and output various sources of torque,
- including gravitational torques, MHD torques associated with the Riemann Solver, torques arising from forces do to radiative transfer,
+ including gravitational torques, MHD torques associated with the Riemann Solver, torques arising from forces due to radiative transfer,
  as well as torques from the direct momentum injection of stellar feedback, including supernovae and stellar winds. We ultimately found 
  a complex interaction in these gas flows, predominantly governed by the gravitational and hydrodynamical torques, with the torques 
  from supernovae playing an interesting role as well. Ultimately, the hydrodynamical torques serve to transfer angular momentum from
@@ -131,7 +131,7 @@ parameters, and fitting 3D spatial maps to visualize observed galaxies.
     </video>
 </figure>
 
-In the FOGGIE simulations, we find an interesting relationship between the local environment in which a galaxy resides and the structure of it's central disk. Essentially, the more satellites and misaligned, cold neutral gas there is near a galaxy, the more likely you are to have misaligned features. These features appear as warps in the outer regions of the galactic disk, or polar rings. In order to characterize such features, as well as facilitate the various other studies of clouds in the atmosphere of these systems, I developed an new clump finder to work with Adaptive Mesh Refinement codes, offering a significant speed up from existing tools. This allowed us to isolate and study these oddly shaped disks, as shown in the video above.
+In the FOGGIE simulations, we find an interesting relationship between the local environment in which a galaxy resides and the structure of its central disk. Essentially, the more satellites and misaligned, cold neutral gas there is near a galaxy, the more likely you are to have misaligned features. These features appear as warps in the outer regions of the galactic disk, or polar rings. In order to characterize such features, as well as facilitate the various other studies of clouds in the atmosphere of these systems, I developed a new clump finder to work with Adaptive Mesh Refinement codes, offering a significant speed up from existing tools. This allowed us to isolate and study these oddly shaped disks, as shown in the video above.
 
 
 
