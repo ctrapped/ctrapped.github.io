@@ -106,7 +106,7 @@ A natural follow up to our previous study on how gas moves onto and through Milk
 <h3 class="h2">Synthetic Observations and Machine Learning</h3>
 
 <figure>
-    <img align="right" width="600" height="100" src="./assets/img/MF_no_m12m.png" style="margin:0px 50px">
+    <img align="right" width="600" height="262" src="./assets/img/m12c_i45_pa90_515.png" style="margin:0px 50px">
 </figure>
 
 While we find overall consistency of our results and observational constraints, more detailed comparisons are needed to test
